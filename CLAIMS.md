@@ -6,7 +6,7 @@ statements, assumptions, and arguments.
 
 **Repository headline:** This repository contains no claimed proof or disproof. A
 machine-checked proof was announced by others on 2026-11-20 and is under community
-verification ([record](docs/10-external-claim-2026-11.md)); it has not been reproduced
+verification ([record](docs/10-external-claim-2026-11.md); status on 2026-12-10 in [doc 11](docs/11-external-claims-2026-12.md)); it has not been reproduced
 or reviewed here.
 
 Evidence states follow [`CONTRIBUTING.md`](CONTRIBUTING.md). None of the written proofs

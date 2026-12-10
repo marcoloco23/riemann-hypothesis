@@ -56,6 +56,7 @@ work begins.
 | 08 | [docs/08-community-integration.md](docs/08-community-integration.md) | How to publish this work openly and connect modular claims to Tao's IEANTN project. |
 | 09 | [docs/09-publication-checklist.md](docs/09-publication-checklist.md) | Release readiness and remaining GitHub account actions. |
 | 10 | [docs/10-external-claim-2026-11.md](docs/10-external-claim-2026-11.md) | Dated record of the November 2026 announcement of a Lean proof, its verification status, and what it means here. |
+| 11 | [docs/11-external-claims-2026-12.md](docs/11-external-claims-2026-12.md) | Dated record of the December 2026 announcement (abc, Vojta, effective Mordell and others; statements only) and of the state of the November proof |
 
 Reference material: [references/bibliography.md](references/bibliography.md).
 
