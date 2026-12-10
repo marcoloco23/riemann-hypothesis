@@ -90,13 +90,13 @@ machine-assistance disclosure, and prepared outreach. The remaining issues are
 account-level or external:
 
 1. The repository is now public at
-   [`marcoloco23/riemann-hypothesis`](https://github.com/marcoloco23/riemann-hypothesis),
+   [`marcoloco23/open-mathematics`](https://github.com/marcoloco23/open-mathematics),
    with Discussions, issue forms, topics, labels, security checks, and managed merge
    settings.
 2. The published history excludes the previously bundled third-party PDF and personal
    email address. The paper remains available through its authoritative arXiv link.
 3. The GitHub `Verify` workflow passes on `main`, and the annotated `v0.1.0` tag has a
-   public [GitHub release](https://github.com/marcoloco23/riemann-hypothesis/releases/tag/v0.1.0).
+   public [GitHub release](https://github.com/marcoloco23/open-mathematics/releases/tag/v0.1.0).
 4. The Lean project is not initialized. The prose and computations are public,
    now, but evidence levels must distinguish written proof, same-author audit,
    independent review, numerical check, and machine-checked proof.

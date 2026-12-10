@@ -9,7 +9,7 @@
 We maintain an open, reproducible, explicitly non-solution-claiming research repository
 on the Riemann hypothesis:
 
-<https://github.com/marcoloco23/riemann-hypothesis>
+<https://github.com/marcoloco23/open-mathematics>
 
 Our first possible IEANTN contribution is a precise Riemann-Weil explicit formula for
 ζ in a fixed normalization and test-function class. The repository contains a complete
