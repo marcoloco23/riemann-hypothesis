@@ -1,4 +1,4 @@
-# The Riemann Hypothesis — Research Repository
+# Open Mathematics — Research Repository
 
 > **Current status (2026-11-21):** a machine-checked proof of RH, and of GRH for Dirichlet
 > L-functions, was announced outside this project on 2026-11-20 and is under community
@@ -8,7 +8,9 @@
 > evidence state of every highlighted result.
 
 This is an open, community-oriented research workspace for rigorous and reproducible
-work around the Riemann hypothesis. It preserves written arguments, computations,
+mathematics. It began as, and still mostly is, work around the Riemann hypothesis. It also
+holds a [watch](watch/README.md) of external claims and a list of exactly stated open
+[problems](problems/README.md). It preserves written arguments, computations,
 counterexamples, failed approaches, audits, and formalization plans so other researchers
 can verify, correct, reuse, or continue them.
 

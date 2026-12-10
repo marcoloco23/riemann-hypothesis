@@ -40,7 +40,7 @@ issues: a missing `1/n!` in the Andreief normalization and the exponent
 
 We have published the derivation, scripts, exact source references, and limitations at:
 
-<https://github.com/marcoloco23/riemann-hypothesis/tree/v0.1.0/workspace/scratch/dimitrov-xu-boundary/dx-erratum>
+<https://github.com/marcoloco23/open-mathematics/tree/v0.1.0/workspace/scratch/dimitrov-xu-boundary/dx-erratum>
 
 The work was substantially machine-assisted. A separate blind machine-assisted
 re-derivation reproduced the algebra and numerical counterexample, but it has not yet
